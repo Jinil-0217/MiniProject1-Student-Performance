@@ -1,0 +1,9 @@
+Student,Class,Subject,Score,Result
+A,10A,Math,85.0,Pass
+B,10A,Science,90.0,Pass
+C,10A,Math,87.5,Pass
+D,10B,Math,70.0,Fail
+E,10B,Science,88.0,Pass
+F,10B,Science,95.0,Pass
+G,10C,Math,60.0,Fail
+H,10C,Science,60.0,Fail
